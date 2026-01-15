@@ -16,7 +16,7 @@ days = st.number_input("Enter Days to Search (1-30):", min_value=1, max_value=30
 
 # List of broader keywords
 keywords = [
- "Industrial process", "Manufacturing process", "Factory production", "How it’s made", 
+ "Inside the modern pizza factory", "Manufacturing process", "Factory production", "How it’s made", 
 "Modern manufacturing", "Industrial documentary", "Factory tour", "Industrial technology", "Automated manufacturing", 
 "Food processing", "Food manufacturing", "Packaged food production", "Food factory", 
 "Industrial food processing", "Large-scale food production", "Snack manufacturing", 
